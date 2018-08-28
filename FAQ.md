@@ -12,6 +12,8 @@
             ╩═╝ ╚═╝ ╩╚═ ═╩╝ ╩═╝ ╚═╝ ╚═╝ ╚═╝       ╩  ╚═╝ ╩ ╩ ╩ ╩ o 
 ```
 
+[中文版 FAQ](常见问题)
+
 ### 🏦 What is LDB?
 
 LDB (LORDLESS Building) is the ERC-721 digital asset in the game.
