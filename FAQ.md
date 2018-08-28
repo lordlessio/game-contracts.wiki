@@ -17,7 +17,7 @@
 LDB (LORDLESS Building) is the ERC-721 digital asset in the game.
 LDB is responsible for the distribution of the candy task, which is the bridge between the project side and the user.
 
-**LDB? Features are as follows: **
+**LDB? Features are as follows:**
 
 * 🍬 LDB has the ability to receive various types of candy missions to LORDLESS
 * 🏦 LDB can be freely traded on [ERC721 Market](https://lordless.games/market), and its value is determined by the characteristics of "knownness" and "impact".
@@ -62,7 +62,7 @@ LDB is responsible for the distribution of the candy task, which is the bridge b
 | 800 - 1799| A | 25% |
 | 1800 - 3999| B | 55% |
 
-What is the release rule for ### LDB??
+### What is the release rule for LDB??
 
 The total circulation is 4,000?, each issue is 20
 
@@ -70,9 +70,9 @@ The total circulation is 4,000?, each issue is 20
 
 * 📈 AC is Activeness, is the embodiment of the degree of activity??
 * 🤴 AC directly determines its subject `LEVEL`
-* 👑 AC ? and Popularity affect Influence
+* 👑 AC and Popularity affect Influence
 
 ### What is the Influence property of LDB?
 
-👑 Influence ?? is the embodiment of LDB's comprehensive ability, determined by AC and Popularity?
+👑 Influence is the embodiment of LDB's comprehensive ability, determined by AC and Popularity?
 💰 Influence The higher the proportion of APs obtained in each round of Round, the more tasks that can be issued, and the greater the reward that the lord can live.
