@@ -35,13 +35,13 @@ LDB is responsible for the distribution of the candy task, which is the bridge b
 | LDB | - | ⬆️ | ⬇️ |
 
 ### What is AP?
-* ???AP is Action Point, ???? Receiving task consumes AP ⬇️
+* AP is Action Point, ???? Receiving task consumes AP ⬇️
 * 🕗 AP resets every 8 hours
 
 ### What is Round?
 
 * 🍭 Round is the minimum unit of the project party to deliver candy tasks ⌛
-* 📍 Each Round contains `Candy Total' ``Candy Type` `Task Type` `End Time` and other attributes
+* 📍 Each Round contains `Candy Total` `Candy Type` `Task Type` `End Time` and other attributes
 
 ### What is the role of LEVEL?
 
