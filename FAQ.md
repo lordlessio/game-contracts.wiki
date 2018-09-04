@@ -90,11 +90,12 @@ The energy point of the tavern describes the amount that the tavern can assign t
 
 The mission is at the heart of the LORDLESS world. Any host will create a task in the form of a "round". In a single round, LORDLESS will provide the reward consumption for a single task in real time. The host needs to determine the start time, end time, task type, task name, task content, and most important task total rewards for the task for that round.
 The sign of the end of a single round of missions means:
-* ????無️ All rewards for the duration of the round are all issued in the form of tasks.
-* 结束 The duration of the round ends
+
+* 🈚️ All rewards for the duration of the round are all issued in the form of tasks.
+* ⌛ The duration of the round ends
 
 If the duration of a round ends but the reward is not issued, it will be returned to the original address.
 
-What is the distribution rule for ### Tavern??
+### What is the distribution rule for Tavern
 
-The total circulation is 4,000?, each issue is 20
+The total circulation is 4,000, each issue is 20
