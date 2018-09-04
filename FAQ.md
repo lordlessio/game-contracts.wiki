@@ -30,13 +30,10 @@ The tavern is a relatively special and rare digital asset in LORDLESS, the ERC-7
 
 ### What is TavernMaster?
 
-The owner of a tavern is the TavernMaster. Once the user becomes the TavernMaster, you will be the dual identity of "Bounty Hunter" and "TavernMaster" from then on. The shopkeeper has the right to buy and sell taverns, as well as the franchise rewards. After the recruitment is open, you can also organize the recruited bounty hunters to fight and plunder in other taverns or areas.
+The owner of a tavern is the TavernMaster. Once the user becomes the TavernMaster, you will be the dual identity of "Bounty Hunter" and "TavernMaster" from then on. The TavernMaster has the right to buy and sell taverns, as well as the franchise rewards. After the recruitment is open, you can also organize the recruited bounty hunters to fight and plunder in other taverns or areas.
 
-### Host
 
-The Host is the tavernlisher of all tasks in the LORDLESS world and is the provider of all mission rewards. The task of tavernlishing a task is usually a project party with community promotion needs. Any valuable mission in the future can be posted on LORDLESS and provided with digital assets as a reward.
-
-What is the Popularity property of ### Tavern?
+### What is the Popularity property of Tavern?
 
 * 🌍 Popularity indicates the popularity of `Tavern` in the real world
 
@@ -53,7 +50,7 @@ What is the Popularity property of ### Tavern?
 ### What is Task?
 
 * ⌛ Getting candy can start with `Task`
-* ✌️ After the mission is completed, the task executor, the Tavern lord, and the Tavern? parties change as follows:
+* ✌️ After the mission is completed, the Bounty Hunter, the Tavernmaster, and the Tavern parties change as follows:
 
 | Roles | Candy | AC | AP |
 | :-----: | :--: | :--: | :--: |
@@ -65,7 +62,7 @@ What is the Popularity property of ### Tavern?
 
 * 💰 LEVEL of the Bounty Hunter affects the reward of each mission
 * 🍬 Tavern's LEVEL affects the quality of the candy
-* 📈 AC is Activeness, is the embodiment of the degree of activity??
+* 📈 AC is Activeness, is the embodiment of the degree of activity
 * 🤴 AC directly determines its subject `LEVEL`
 * 👑 AC and Popularity affect Influence
 
