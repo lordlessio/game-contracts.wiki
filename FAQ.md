@@ -16,9 +16,9 @@
 
 ### What is the Bounty Hunter?
 
-Everyone who enters the LORDLESS world will become a bounty hunter. Bounty hunters can pick up the tasks posted by the tavernlisher in different taverns. When the mission is completed, the bounty hunter will receive a corresponding reward.
+Everyone who enters the LORDLESS world will become a bounty hunter. Bounty hunters can pick up the tasks posted by the tavernlisher in different taverns. When the task is completed, the bounty hunter will receive a reward.
 
-### 🏦  What is Tavern is?
+### 🏦  What Tavern is?
 
 Tavern is responsible for the distribution of the candy task, which is the bridge between the project side and the user.
 The tavern is a relatively special and rare digital asset in LORDLESS, the ERC-721 token. It is assignable in the LORDLESS original world, but it is never replaceable. Most of the interactions in the virtual world depend on taverns. The core information of the tavern will be stored on the blockchain to ensure that the digital asset is not modified. Since the tavern is the most central and rare asset in LORDLESS, the official will issue a total of 4,000 taverns in multiple installments. The upper limit of the number of taverns will be written into the smart contract, never overdue
@@ -28,9 +28,9 @@ The tavern is a relatively special and rare digital asset in LORDLESS, the ERC-7
 * 🍬 Tavern has the ability to receive various types of candy missions to LORDLESS
 * 🏦 Tavern can trade freely on [ERC721 Market](http://lordless.games/market)
 
-### What is TavernMaster?
+### What is TavernKeeper?
 
-The owner of a tavern is the TavernMaster. Once the user becomes the TavernMaster, you will be the dual identity of "Bounty Hunter" and "TavernMaster" from then on. The TavernMaster has the right to buy and sell taverns, as well as the franchise rewards. After the recruitment is open, you can also organize the recruited bounty hunters to fight and plunder in other taverns or areas.
+The owner of a tavern is the TavernKeeper. Once the user becomes the TavernKeeper, you will be the dual identity of "Bounty Hunter" and "TavernKeeper" from then on. The TavernKeeper has the right to buy and sell taverns, as well as the franchise rewards. After the recruitment is open, you can also organize the recruited bounty hunters to fight and plunder in other taverns or areas.
 
 
 ### What is the Popularity property of Tavern?
@@ -50,12 +50,12 @@ The owner of a tavern is the TavernMaster. Once the user becomes the TavernMaste
 ### What is Task?
 
 * ⌛ Getting candy can start with `Task`
-* ✌️ After the mission is completed, the Bounty Hunter, the Tavernmaster, and the Tavern parties change as follows:
+* ✌️ After the mission is completed, the Bounty Hunter, the TavernKeeper, and the Tavern parties change as follows:
 
 | Roles | Candy | AC | AP |
 | :-----: | :--: | :--: | :--: |
 | Bounty Hunter | ⬆️ | ⬆️  | ⬇️ |
-| TavernMaster (Barkeeper) | ️⬆️ | - | ⬇️ |
+| TavernKeeper (Barkeeper) | ️⬆️ | - | ⬇️ |
 | Tavern | - | ⬆️ | ⬇️ |
 
 ### What does AP and LEVEL do?
@@ -68,7 +68,7 @@ The owner of a tavern is the TavernMaster. Once the user becomes the TavernMaste
 
 Activity is the embodiment of how many bounty hunters in the tavern are collecting, executing, and completing tasks. Whenever a bounty hunter completes a mission in the current tavern, the tavern's activity increases. When the activity is accumulated to a certain value, the tavern will be upgraded. The level of the tavern is crucial, as some of the advanced or rare quests will only be tavernlished in the premium tavern, and the bounty hunters will only be available in the premium tavern.
 
-What is the ### Influence property?
+### What is the Influence property?
 
 * 👑 Influence is a reflection of Tavern's comprehensive capabilities, determined by AC and Popularity?
 * 💰 Influence The higher the proportion of APs obtained in each round of Round, the more tasks that can be issued, and the greater the reward that the lord can live.
